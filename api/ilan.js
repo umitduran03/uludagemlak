@@ -444,7 +444,7 @@ module.exports = async (req, res) => {
       ogType: 'article',
       ogImage,
       ogImageAlt: `${listing.title} - ${locationText}`,
-      keywords: `${listing.title}, ${locationText}, Sandıklı ${typeLabel.toLowerCase()} ${propLabel.toLowerCase()}, Uludağ Emlak`,
+      keywords: `${listing.title}, ${locationText}, Sandıklı ${typeLabel.toLowerCase()} ${propLabel.toLowerCase()}${['daire', 'mustakil', 'villa'].includes(listing.propertyType) ? `, Sandıklı ${typeLabel.toLowerCase()} ev` : ''}, Uludağ Emlak`,
       jsonLdGraph: [buildRealEstateAgentJsonLd(), listingLd, breadcrumbLd],
       activePath: categoryHref,
       bodyHtml,

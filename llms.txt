@@ -13,13 +13,13 @@ Uludağ Emlak (`https://www.uludagemlakk.com`), Afyonkarahisar Sandıklı merkez
 
 ## Sandıklı Emlak Kategorileri
 
-- **Sandıklı Kiralık Daire:** https://www.uludagemlakk.com/sandikli-kiralik-daire
-- **Sandıklı Eşyalı Kiralık Daire (1+0 / 1+1):** https://www.uludagemlakk.com/sandikli-esyali-kiralik-daire
-- **Sandıklı Satılık Daire:** https://www.uludagemlakk.com/sandikli-satilik-daire
+- **Sandıklı Kiralık Daire & Kiralık Ev:** https://www.uludagemlakk.com/sandikli-kiralik-daire
+- **Sandıklı Eşyalı Kiralık Daire & Eşyalı Ev (1+0 / 1+1):** https://www.uludagemlakk.com/sandikli-esyali-kiralik-daire
+- **Sandıklı Satılık Daire & Satılık Ev:** https://www.uludagemlakk.com/sandikli-satilik-daire
 - **Sandıklı Satılık Arsa:** https://www.uludagemlakk.com/sandikli-satilik-arsa
 - **Sandıklı Satılık Tarla & Bağ-Bahçe:** https://www.uludagemlakk.com/sandikli-satilik-tarla
 - **Sandıklı Satılık Müstakil Ev & Villa:** https://www.uludagemlakk.com/sandikli-mustakil-ev
-- **Sandıklı Günlük Kiralık & Termal Apart:** https://www.uludagemlakk.com/sandikli-gunluk-kiralik
+- **Sandıklı Günlük Kiralık Ev, Daire & Termal Apart:** https://www.uludagemlakk.com/sandikli-gunluk-kiralik
 - **Sandıklı Dükkan, Ofis & Devren İş Yeri:** https://www.uludagemlakk.com/sandikli-dukkan-isyeri
 
 ## Sandıklı Mahalle & Bölge Rehberleri

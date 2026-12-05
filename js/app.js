@@ -331,11 +331,14 @@ async function getFilteredListings(forceRefresh = false) {
   const sort = document.getElementById('filter-sort')?.value || 'newest';
 
   if (searchVal) {
+    const tokens = searchVal.split(/\s+/).filter(Boolean);
     listings = listings.filter((l) => {
+      const isHome = ['daire', 'mustakil', 'villa'].includes(l.propertyType);
+      const synonyms = isHome ? 'ev konut mesken' : (l.propertyType === 'arsa' ? 'arazi parsel' : '');
       const hay = normalizeTR(
-        `${l.title || ''} ${l.location || ''} ${l.description || ''} ${l.adaParsel || ''} ${l.imarDurumu || ''} ${PROPERTY_TYPE_LABELS[l.propertyType] || ''} ${LISTING_TYPE_LABELS[l.listingType] || ''}`
+        `${l.title || ''} ${l.location || ''} ${l.description || ''} ${l.adaParsel || ''} ${l.imarDurumu || ''} ${PROPERTY_TYPE_LABELS[l.propertyType] || ''} ${LISTING_TYPE_LABELS[l.listingType] || ''} ${synonyms}`
       );
-      return hay.includes(searchVal);
+      return tokens.every((tok) => hay.includes(tok));
     });
   }
 

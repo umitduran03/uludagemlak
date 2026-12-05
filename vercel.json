@@ -1,6 +1,12 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/sandikli-kiralik-ev", "destination": "/sandikli-kiralik-daire", "permanent": true },
+    { "source": "/sandikli-satilik-ev", "destination": "/sandikli-satilik-daire", "permanent": true },
+    { "source": "/sandikli-esyali-kiralik-ev", "destination": "/sandikli-esyali-kiralik-daire", "permanent": true },
+    { "source": "/sandikli-gunluk-kiralik-ev", "destination": "/sandikli-gunluk-kiralik", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
     { "source": "/ilan-gorsel/:id", "destination": "/api/ilan-gorsel?id=:id" },
