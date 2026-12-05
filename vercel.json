@@ -1,0 +1,62 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" },
+    { "source": "/ilan-gorsel/:id", "destination": "/api/ilan-gorsel?id=:id" },
+    { "source": "/ilan/:slug", "destination": "/api/ilan?slug=:slug" },
+    { "source": "/sandikli-kiralik-daire", "destination": "/api/sayfa?slug=sandikli-kiralik-daire" },
+    { "source": "/sandikli-satilik-daire", "destination": "/api/sayfa?slug=sandikli-satilik-daire" },
+    { "source": "/sandikli-satilik-arsa", "destination": "/api/sayfa?slug=sandikli-satilik-arsa" },
+    { "source": "/sandikli-satilik-tarla", "destination": "/api/sayfa?slug=sandikli-satilik-tarla" },
+    { "source": "/sandikli-mustakil-ev", "destination": "/api/sayfa?slug=sandikli-mustakil-ev" },
+    { "source": "/sandikli-esyali-kiralik-daire", "destination": "/api/sayfa?slug=sandikli-esyali-kiralik-daire" },
+    { "source": "/sandikli-gunluk-kiralik", "destination": "/api/sayfa?slug=sandikli-gunluk-kiralik" },
+    { "source": "/sandikli-dukkan-isyeri", "destination": "/api/sayfa?slug=sandikli-dukkan-isyeri" },
+    { "source": "/sandikli-ece-mahallesi-emlak", "destination": "/api/sayfa?slug=sandikli-ece-mahallesi-emlak" },
+    { "source": "/sandikli-hisar-mahallesi-emlak", "destination": "/api/sayfa?slug=sandikli-hisar-mahallesi-emlak" },
+    { "source": "/sandikli-fatih-zafer-mahallesi-emlak", "destination": "/api/sayfa?slug=sandikli-fatih-zafer-mahallesi-emlak" },
+    { "source": "/sandikli-hudai-kaplicalari-sorkun-tarla-arsa", "destination": "/api/sayfa?slug=sandikli-hudai-kaplicalari-sorkun-tarla-arsa" },
+    { "source": "/sandikli-emlak-rehberi", "destination": "/api/sayfa?slug=sandikli-emlak-rehberi" },
+    { "source": "/hakkimizda", "destination": "/api/sayfa?slug=hakkimizda" },
+    { "source": "/iletisim", "destination": "/api/sayfa?slug=iletisim" },
+    { "source": "/sss", "destination": "/api/sayfa?slug=sss" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    },
+    {
+      "source": "/(llms\\.txt|llms-full\\.txt|robots\\.txt)",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/(logo\\.png|favicon.*\\.png|apple-touch-icon\\.png)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+      ]
+    }
+  ]
+}

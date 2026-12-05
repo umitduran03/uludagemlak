@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO Temel Meta Etiketleri -->
-    <title>Uludağ Emlak | Sandıklı'da Satılık & Kiralık Emlak İlanları</title>
-    <meta name="description" content="Afyonkarahisar Sandıklı'da satılık daire, kiralık daire, kiralık ev, satılık ev, villa, arsa, tarla ve müstakil ev ilanları. Uludağ Emlak ile güvenilir ve profesyonel emlak hizmeti. Hemen ilanları inceleyin.">
-    <meta name="keywords" content="Sandıklı emlak, Afyonkarahisar emlak, satılık daire Sandıklı, kiralık daire Sandıklı, kiralık ev Sandıklı, satılık ev Sandıklı, satılık arsa Sandıklı, satılık tarla Sandıklı, tarla, arsa, villa, müstakil ev, dükkan, Uludağ Emlak, emlak ilanları, günlük kiralık Sandıklı">
+    <title>Uludağ Emlak Sandıklı | Satılık &amp; Kiralık Daire, Arsa, Tarla, Ev İlanları</title>
+    <meta name="description" content="Afyonkarahisar Sandıklı'da satılık daire, kiralık daire, kiralık ev, eşyalı 1+0/1+1 stüdyo, müstakil ev, villa, imarlı arsa, satılık tarla ve iş yeri ilanları. Uludağ Emlak ile güvenilir gayrimenkul danışmanlığı.">
+    <meta name="keywords" content="Sandıklı emlak, Sandıklı kiralık daire, Sandıklı satılık daire, Sandıklı kiralık ev, Sandıklı satılık arsa, Sandıklı satılık tarla, Sandıklı müstakil ev, Sandıklı günlük kiralık, Afyonkarahisar Sandıklı emlak, Uludağ Emlak">
     <meta name="author" content="Uludağ Emlak">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <meta name="googlebot" content="index, follow">
@@ -16,27 +16,38 @@
     <!-- Bölge ve Dil -->
     <meta name="geo.region" content="TR-03">
     <meta name="geo.placename" content="Sandıklı, Afyonkarahisar">
+    <meta name="geo.position" content="38.4639339;30.2736207">
+    <meta name="ICBM" content="38.4639339, 30.2736207">
     <meta name="language" content="Turkish">
     <meta http-equiv="content-language" content="tr">
 
-    <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Uludağ Emlak | Sandıklı'da Satılık & Kiralık Emlak İlanları">
-    <meta property="og:description" content="Afyonkarahisar Sandıklı'da satılık daire, kiralık daire, villa, arsa ilanları. Güvenilir emlak hizmeti.">
+    <meta property="og:title" content="Uludağ Emlak Sandıklı | Satılık &amp; Kiralık Daire, Arsa, Tarla, Ev İlanları">
+    <meta property="og:description" content="Afyonkarahisar Sandıklı'da satılık &amp; kiralık daire, eşyalı stüdyo, müstakil ev, imarlı arsa ve satılık tarla ilanları. Yetkili yerel emlak ofisi Uludağ Emlak.">
     <meta property="og:url" content="https://www.uludagemlakk.com/">
     <meta property="og:site_name" content="Uludağ Emlak">
     <meta property="og:locale" content="tr_TR">
+    <meta property="og:image" content="https://www.uludagemlakk.com/logo.png">
+    <meta property="og:image:alt" content="Uludağ Emlak Sandıklı Logo">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Uludağ Emlak | Sandıklı'da Emlak İlanları">
-    <meta name="twitter:description" content="Satılık & kiralık daire, villa, arsa ilanları. Güvenilir emlak hizmeti.">
+    <meta name="twitter:title" content="Uludağ Emlak Sandıklı | Satılık &amp; Kiralık Emlak İlanları">
+    <meta name="twitter:description" content="Sandıklı'da satılık daire, kiralık daire, arsa, tarla ve müstakil ev ilanları.">
+    <meta name="twitter:image" content="https://www.uludagemlakk.com/logo.png">
 
-    <!-- Tema ve Mobil -->
+    <!-- Tema, İkon ve Keşif -->
     <meta name="theme-color" content="#0071E3">
     <meta name="apple-mobile-web-app-title" content="Uludağ Emlak">
     <meta name="application-name" content="Uludağ Emlak">
     <meta name="mobile-web-app-capable" content="yes">
+    <link rel="icon" href="favicon-16.png?v=3" sizes="16x16" type="image/png">
+    <link rel="icon" href="favicon-32.png?v=3" sizes="32x32" type="image/png">
+    <link rel="icon" href="favicon.png?v=3" sizes="192x192" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+    <link rel="manifest" href="manifest.json">
+    <link rel="alternate" type="text/plain" href="https://www.uludagemlakk.com/llms.txt" title="Uludağ Emlak LLM Rehberi">
 
     <!-- Preconnect & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,44 +55,147 @@
     <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://uludagemlak-b5c3d.firebaseapp.com" crossorigin>
     <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
+    <script>
+    (function () {
+      if (location.protocol === 'file:' || typeof fetch !== 'function') return;
+      var base = 'https://firestore.googleapis.com/v1/projects/uludagemlak-b5c3d/databases/(default)/documents';
+      var fields = ['title','price','location','listingType','propertyType','rooms','area','floor','buildingAge','heatingType','description','imageCount','videoUrl','adaParsel','imarDurumu','furnished','archived','archivedAt','createdAt','updatedAt'];
+      var mask = fields.map(function (f) { return 'mask.fieldPaths=' + encodeURIComponent(f); }).join('&');
+      window.__EARLY_BOOT__ = {
+        listings: fetch(base + '/listings?pageSize=100&' + mask).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+        testimonials: fetch(base + '/testimonials?pageSize=50').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      };
+    })();
+    </script>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="css/style.css?v=6">
+    <link rel="stylesheet" href="css/style.css?v=24">
 
-    <!-- Yapısal Veri (JSON-LD) -->
+    <!-- Yapısal Veri (JSON-LD @graph) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "RealEstateAgent",
-      "name": "Uludağ Emlak",
-      "description": "Afyonkarahisar Sandıklı'da satılık ve kiralık emlak ilanları. Daire, villa, arsa, tarla, müstakil ev, dükkan.",
-      "url": "https://www.uludagemlakk.com",
-      "telephone": ["+905324531171", "+905386322878"],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ece Mah. Fenerli Sok. No 3",
-        "addressLocality": "Sandıklı",
-        "addressRegion": "Afyonkarahisar",
-        "postalCode": "03500",
-        "addressCountry": "TR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 38.4637,
-        "longitude": 30.2918
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "09:00",
-        "closes": "18:00"
-      },
-      "sameAs": ["https://www.instagram.com/uludagemlak03"],
-      "areaServed": {
-        "@type": "City",
-        "name": "Sandıklı, Afyonkarahisar"
-      },
-      "priceRange": "₺₺"
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.uludagemlakk.com/#organization",
+          "name": "Uludağ Emlak",
+          "alternateName": ["Uludağ Emlak Sandıklı", "Sandıklı Uludağ Emlak", "Uludağ Ticaret"],
+          "description": "Afyonkarahisar Sandıklı'da satılık ve kiralık daire, kiralık ev, villa, müstakil ev, imarlı arsa, tarla, bağ-bahçe ve dükkan ilanları.",
+          "url": "https://www.uludagemlakk.com",
+          "logo": "https://www.uludagemlakk.com/logo.png",
+          "image": "https://www.uludagemlakk.com/logo.png",
+          "telephone": ["+905324531171", "+905386322878"],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Ece Mah. Fenerli Sok. No 3 (Uludağ Ticaret)",
+            "addressLocality": "Sandıklı",
+            "addressRegion": "Afyonkarahisar",
+            "postalCode": "03500",
+            "addressCountry": "TR"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 38.4639339,
+            "longitude": 30.2736207
+          },
+          "hasMap": "https://www.google.com/maps/dir/?api=1&destination=38.4639339,30.2736207",
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "sameAs": ["https://www.instagram.com/uludagemlak03"],
+          "areaServed": [
+            { "@type": "City", "name": "Sandıklı" },
+            { "@type": "AdministrativeArea", "name": "Ece Mahallesi, Sandıklı" },
+            { "@type": "AdministrativeArea", "name": "Hisar Mahallesi, Sandıklı" },
+            { "@type": "AdministrativeArea", "name": "Fatih Mahallesi, Sandıklı" },
+            { "@type": "AdministrativeArea", "name": "Zafer Mahallesi, Sandıklı" },
+            { "@type": "AdministrativeArea", "name": "Sorkun, Sandıklı" },
+            { "@type": "AdministrativeArea", "name": "Hüdai Kaplıcaları, Sandıklı" }
+          ],
+          "knowsAbout": [
+            "Sandıklı kiralık daire",
+            "Sandıklı satılık daire",
+            "Sandıklı satılık arsa",
+            "Sandıklı satılık tarla",
+            "Sandıklı müstakil ev",
+            "Sanjet jeotermal ısıtmalı konutlar"
+          ],
+          "priceRange": "₺₺"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.uludagemlakk.com/#website",
+          "url": "https://www.uludagemlakk.com/",
+          "name": "Uludağ Emlak Sandıklı",
+          "inLanguage": "tr-TR",
+          "publisher": { "@id": "https://www.uludagemlakk.com/#organization" },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.uludagemlakk.com/?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Sandıklı'da kiralık daire fiyatları ne kadar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Afyonkarahisar Sandıklı'da kiralık daire fiyatları oda sayısına, eşya durumuna ve ısıtma tipine göre değişir. Şehir merkezindeki eşyalı 1+0 ve 1+1 daireler ortalama 12.500 TL - 16.000 TL, 2+1 ve sıfır 3+1 daireler ise 12.500 TL - 20.000+ TL bandındadır."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Sandıklı'da kiralık ve satılık evlerde hangi mahalleler tercih ediliyor?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ece Mahallesi (şehir merkezi ve Çarşamba Pazarı çevresi), Hisar Mahallesi (Barbaros Okulları ve Millet Bahçesi çevresi), Fatih Mahallesi ve Zafer Mahallesi (TOKİ bölgesi) Sandıklı'da en çok talep gören mahallelerdir."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Sandıklı'da satılık tarla ve arsa alırken nelere dikkat edilmeli?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ada/parsel bilgisi, müstakil tapu durumu, resmi kadastro yoluna cephe, imar durumu ve sulama/enerji altyapısı mutlaka kontrol edilmelidir. Uludağ Emlak tüm arsa ve tarlalarda satış öncesi tapu ve parsel doğrulaması yapar."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Sandıklı'da Sanjet jeotermal ısıtmalı dairelerin avantajı nedir?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sanjet şehir jeotermal ısıtma sistemi Sandıklı'nın sert kış koşullarında 24 saat kesintisiz ve ekonomik ısınma sağlar. İlan sayfalarımızda ısıtma tipi açıkça belirtilir."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Memur ve öğrenciler için eşyalı veya günlük kiralık bulunuyor mu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Evet, belediye, okullar, bankalar ve marketlere yürüme mesafesinde eşyalı 1+0 stüdyo ve 1+1 kiralık daireler Eşyalı Kiralık Daire kategorisinde, kısa dönem konaklama bilgileri ise Günlük Kiralık sayfamızda yer alır."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Evimi, arsamı veya tarlamı Uludağ Emlak ile nasıl satabilirim?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "0532 453 11 71 (Ercan Uludağ) veya 0538 632 28 78 (Hüseyin Uludağ) numaralarından arayarak ya da sitemizdeki ücretsiz ekspertiz formunu kullanarak yerinde değerleme ve ilan yayını talep edebilirsiniz."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 </head>
@@ -89,35 +203,98 @@
 
     <!-- HEADER -->
     <header id="header" role="banner">
-        <nav class="nav-container">
-            <button id="logo-btn" class="logo-btn" title="Uludağ Emlak">
+        <nav class="nav-container" aria-label="Ana menü">
+            <a href="#hero" id="logo-btn" class="logo-btn" title="Uludağ Emlak Ana Sayfa">
                 <img src="logo.png" alt="Uludağ Emlak Logo" class="logo-img" width="180" height="90" fetchpriority="high">
-            </button>
+            </a>
             <div id="nav-links" class="nav-links">
                 <a href="#hero" class="nav-link">Ana Sayfa</a>
                 <a href="#listings-section" class="nav-link">İlanlar</a>
                 <a href="#testimonials-section" class="nav-link">Memnuniyet</a>
+                <a href="#sell-cta-section" class="nav-link">Mülk Sat / Kirala</a>
                 <a href="#contact-section" class="nav-link">İletişim</a>
             </div>
-            <div id="admin-controls" class="admin-controls hidden">
-                <span class="admin-badge">👤 Yönetici</span>
-                <button id="admin-logout-btn" class="btn btn-ghost btn-small">Çıkış</button>
+            <div class="header-cta-group">
+                <div id="admin-controls" class="admin-controls hidden">
+                    <span class="admin-badge">Yönetici</span>
+                    <button id="admin-logout-btn" class="btn btn-ghost btn-small">Çıkış</button>
+                </div>
+                <a href="tel:+905324531171" class="header-call-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    0532 453 11 71
+                </a>
             </div>
-            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menü">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <div class="mobile-quick-nav" aria-label="Mobil hızlı menü">
+                <a href="#listings-section" class="mobile-nav-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                    <span>İlanlar</span>
+                </a>
+                <a href="#sell-cta-section" class="mobile-nav-item mobile-nav-cta">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+                    <span>İlan Ver</span>
+                </a>
+                <a href="#testimonials-section" class="mobile-nav-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <span>Yorumlar</span>
+                </a>
+                <a href="#contact-section" class="mobile-nav-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>İletişim</span>
+                </a>
+            </div>
         </nav>
     </header>
 
     <main>
     <!-- HERO SECTION -->
-    <section id="hero" class="hero" aria-label="Ana tanıtım">
-        <div class="hero-content">
-            <h1 class="hero-title">Hayalinizdeki<br>Evi Bulun</h1>
-            <p class="hero-subtitle">Uludağ Emlak ile güvenilir ve profesyonel emlak hizmeti.<br>Satılık, kiralık ve günlük kiralık seçenekleriyle yanınızdayız.</p>
-            <a href="#listings-section" class="btn btn-primary btn-large">İlanları Keşfet</a>
+    <section id="hero" class="hero" aria-label="Sandıklı Emlak Ana Tanıtım">
+        <div class="hero-content container">
+            <span class="hero-eyebrow"><span class="gold-dot"></span> Afyonkarahisar · Sandıklı</span>
+            <h1 class="hero-title">
+                Sandıklı Satılık &amp; Kiralık
+                <span class="hero-title-accent">Daire, Arsa, Tarla ve Konut Portföyü</span>
+            </h1>
+            <p class="hero-subtitle">Ece, Hisar, Fatih, Zafer (TOKİ), Millet Bahçesi ve Sorkun başta olmak üzere Sandıklı'nın güncel gayrimenkul portföyü.</p>
+
+            <!-- BİRLEŞİK APPLE ARAMA DOCK'U -->
+            <form id="hero-search-form" class="hero-search-dock" role="search" aria-label="Sandıklı emlak ilanı ara">
+                <div class="hero-dock-field">
+                    <svg class="hero-dock-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    <input type="text" id="hero-search-input" class="hero-dock-input" placeholder="Mahalle, oda veya kelime (Örn: Hisar, 3+1, Sorkun)" aria-label="Kelime veya mahalle ara">
+                </div>
+                <div class="hero-dock-field">
+                    <select id="hero-type-select" class="hero-dock-select" aria-label="İlan türü">
+                        <option value="all">Satılık &amp; Kiralık</option>
+                        <option value="satilik">Satılık</option>
+                        <option value="kiralik">Kiralık</option>
+                        <option value="gunluk">Günlük Kiralık</option>
+                    </select>
+                </div>
+                <div class="hero-dock-field hero-dock-field-last">
+                    <select id="hero-property-select" class="hero-dock-select" aria-label="Emlak tipi">
+                        <option value="all">Tüm Emlak Tipleri</option>
+                        <option value="daire">Daire</option>
+                        <option value="mustakil">Müstakil Ev</option>
+                        <option value="villa">Villa</option>
+                        <option value="arsa">Arsa</option>
+                        <option value="tarla">Tarla</option>
+                        <option value="bahce">Bağ / Bahçe</option>
+                        <option value="dukkan">Dükkan</option>
+                        <option value="ofis">Ofis</option>
+                        <option value="devren">Devren / İş Yeri</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary hero-dock-btn">İlan Ara</button>
+            </form>
+
+            <nav class="hero-chips" aria-label="Hızlı kategori bağlantıları">
+                <a href="/sandikli-kiralik-daire" class="hero-chip">Kiralık Daire</a>
+                <a href="/sandikli-satilik-daire" class="hero-chip">Satılık Daire</a>
+                <a href="/sandikli-satilik-arsa" class="hero-chip">Satılık Arsa</a>
+                <a href="/sandikli-satilik-tarla" class="hero-chip">Satılık Tarla</a>
+                <a href="/sandikli-mustakil-ev" class="hero-chip">Müstakil Ev</a>
+                <a href="/sandikli-esyali-kiralik-daire" class="hero-chip">Eşyalı Kiralık</a>
+            </nav>
         </div>
     </section>
 
@@ -125,14 +302,31 @@
     <section id="listings-section" class="section" aria-label="Emlak ilanları">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Güncel İlanlar</h2>
+                <div class="section-title-group">
+                    <h2 id="listings-section-title" class="section-title">Güncel İlanlar</h2>
+                    <span id="results-count" class="results-pill"></span>
+                </div>
                 <button id="admin-add-btn" class="btn btn-primary admin-only hidden">
                     <span>＋</span> Yeni İlan Ekle
                 </button>
             </div>
-            
-            <!-- FİLTRELER -->
+
+            <!-- YÖNETİCİ YAYIN / ARŞİV SEKMELERİ -->
+            <div id="admin-listings-tabs" class="admin-listings-tabs admin-only hidden" role="tablist" aria-label="Yönetici ilan görünümü">
+                <button type="button" class="admin-tab-btn active" data-tab="active" role="tab" aria-selected="true">
+                    Yayındaki İlanlar <span id="admin-active-count" class="admin-tab-count">0</span>
+                </button>
+                <button type="button" class="admin-tab-btn" data-tab="archived" role="tab" aria-selected="false">
+                    Arşivlenenler <span id="admin-archived-count" class="admin-tab-count">0</span>
+                </button>
+            </div>
+
+            <!-- KAPSÜL FİLTRE ÇUBUĞU -->
             <div class="filter-bar">
+                <div class="filter-group filter-search-wrap">
+                    <svg class="filter-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    <input type="search" id="filter-search" class="filter-input" placeholder="Başlık, mahalle veya özellik ara..." aria-label="İlanlarda ara">
+                </div>
                 <div class="filter-group">
                     <select id="filter-type" class="filter-select" aria-label="İlan türüne göre filtrele">
                         <option value="all">Tüm İlan Türleri</option>
@@ -148,8 +342,11 @@
                         <option value="villa">Villa</option>
                         <option value="mustakil">Müstakil Ev</option>
                         <option value="arsa">Arsa</option>
+                        <option value="tarla">Tarla</option>
+                        <option value="bahce">Bağ / Bahçe</option>
                         <option value="dukkan">Dükkan</option>
                         <option value="ofis">Ofis</option>
+                        <option value="devren">Devren / İş Yeri</option>
                     </select>
                 </div>
                 <div class="filter-group">
@@ -160,22 +357,37 @@
                         <option value="price-desc">Fiyat (Azalan)</option>
                     </select>
                 </div>
+                <button type="button" id="filter-favorites-btn" class="btn filter-fav-btn" aria-pressed="false">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    Favorilerim (<span id="favorites-count">0</span>)
+                </button>
             </div>
 
             <!-- İLAN GRİD -->
             <div id="listings-grid" class="listings-grid">
-                <!-- İlan kartları JavaScript ile render edilecek -->
-            <div class="loading-container">
-              <div class="loading-spinner"></div>
-              <p class="loading-text">İlanlar yükleniyor...</p>
+                <div class="loading-container">
+                    <div class="loading-spinner"></div>
+                    <p class="loading-text">İlanlar yükleniyor...</p>
+                </div>
             </div>
-            </div>
+
+            <noscript>
+                <div class="ssr-noscript-links">
+                    <p>Sandıklı emlak kategorilerimizi doğrudan inceleyin:</p>
+                    <a href="/sandikli-kiralik-daire">Sandıklı Kiralık Daire</a> ·
+                    <a href="/sandikli-satilik-daire">Sandıklı Satılık Daire</a> ·
+                    <a href="/sandikli-satilik-arsa">Sandıklı Satılık Arsa</a> ·
+                    <a href="/sandikli-satilik-tarla">Sandıklı Satılık Tarla</a> ·
+                    <a href="/sandikli-mustakil-ev">Sandıklı Müstakil Ev</a> ·
+                    <a href="/sandikli-emlak-rehberi">Sandıklı Emlak Rehberi</a>
+                </div>
+            </noscript>
 
             <!-- BOŞ DURUM -->
             <div id="empty-state" class="empty-state hidden">
                 <div class="empty-icon">🏘️</div>
                 <h3>Henüz ilan bulunmuyor</h3>
-                <p>Yakında yeni ilanlar eklenecektir.</p>
+                <p>Seçtiğiniz kriterlere uygun ilan bulunamadı veya yakında eklenecektir.</p>
             </div>
         </div>
     </section>
@@ -190,7 +402,6 @@
                 </button>
             </div>
 
-            <!-- TESTIMONIAL CAROUSEL -->
             <div class="testimonials-wrapper">
                 <button id="testimonial-prev" class="testimonial-nav testimonial-nav-prev" aria-label="Önceki">❮</button>
                 <div id="testimonials-grid" class="testimonials-grid">
@@ -199,7 +410,6 @@
                 <button id="testimonial-next" class="testimonial-nav testimonial-nav-next" aria-label="Sonraki">❯</button>
             </div>
 
-            <!-- BOŞ DURUM -->
             <div id="testimonials-empty" class="empty-state hidden">
                 <div class="empty-icon">💬</div>
                 <h3 style="color: rgba(255,255,255,0.7);">Henüz yorum bulunmuyor</h3>
@@ -208,38 +418,230 @@
         </div>
     </section>
 
-    <!-- İLETİŞİM SECTION -->
-    <section id="contact-section" class="section section-alt" aria-label="İletişim bilgileri">
+    <!-- ÜCRETSİZ EKSPERTİZ / MÜLKÜNÜZÜ SATIN VEYA KİRALAYIN -->
+    <section id="sell-cta-section" class="section" aria-label="Ücretsiz emlak ekspertiz ve ilan verme">
         <div class="container">
-            <h2 class="section-title" style="text-align: center; margin-bottom: 48px;">İletişim</h2>
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <div class="contact-icon">📞</div>
-                    <h3>Telefon</h3>
-                    <p style="margin-bottom: 8px;"><strong>Ercan ULUDAĞ</strong></p>
-                    <p style="margin-bottom: 16px;"><a href="tel:+905324531171" style="color: #0071E3; text-decoration: none; font-weight: 600;">0532 453 11 71</a></p>
-                    <p style="margin-bottom: 8px;"><strong>Hüseyin ULUDAĞ</strong></p>
-                    <p><a href="tel:+905386322878" style="color: #0071E3; text-decoration: none; font-weight: 600;">0538 632 28 78</a></p>
+            <div class="sell-cta-card">
+                <div class="sell-cta-copy">
+                    <span class="sell-cta-badge">Ücretsiz Yerinde Ekspertiz &amp; Profesyonel Pazarlama</span>
+                    <h2>Sandıklı'daki Evinizi, Arsanızı veya Tarlanızı Değerinde Satın veya Kiralayın</h2>
+                    <p>Mülkünüzü fotoğraf ve video çekimiyle hem web sitemize hem Instagram (@uludagemlak03) hem de hazır alıcı ağımıza hemen çıkaralım.</p>
                 </div>
-                <div class="contact-card">
-                    <div class="contact-icon">📍</div>
-                    <h3>Adres</h3>
-                    <p id="contact-address">Afyonkarahisar Sandıklı Ece Mah. Fenerli Sok. No 3</p>
+                <form id="sell-cta-form" class="sell-cta-form">
+                    <div class="sell-cta-row">
+                        <select id="sell-type" class="form-input" aria-label="İşlem türü">
+                            <option value="Satmak İstiyorum">Satmak İstiyorum</option>
+                            <option value="Kiraya Vermek İstiyorum">Kiraya Vermek İstiyorum</option>
+                            <option value="Ücretsiz Değerleme İstiyorum">Ücretsiz Değerleme İstiyorum</option>
+                        </select>
+                        <select id="sell-property" class="form-input" aria-label="Mülk türü">
+                            <option value="Daire">Daire</option>
+                            <option value="Müstakil Ev / Villa">Müstakil Ev / Villa</option>
+                            <option value="Arsa">Arsa</option>
+                            <option value="Tarla / Bağ-Bahçe">Tarla / Bağ-Bahçe</option>
+                            <option value="Dükkan / İş Yeri">Dükkan / İş Yeri</option>
+                        </select>
+                    </div>
+                    <input type="text" id="sell-location" class="form-input" placeholder="Mahalle / Köy (Örn: Hisar Mah, Sorkun...)" aria-label="Mülk konumu">
+                    <button type="submit" class="btn btn-whatsapp btn-full">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        WhatsApp'tan Hemen Gönder
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SANDIKLI EMLAK KATEGORİLERİ & REHBERİ BENTO GRİD -->
+    <section id="categories-hub" class="section section-alt" aria-label="Sandıklı emlak kategorileri ve rehberi">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Sandıklı Emlak Kategorileri &amp; Rehberi</h2>
+                    <p class="section-subtitle">Aradığınız kategoriye göre tüm güncel Sandıklı ilanlarını inceleyin</p>
                 </div>
+            </div>
+            <div class="hub-grid-3">
+                <a href="/sandikli-kiralik-daire" class="hub-card">
+                    <div class="hub-card-top"><h3>Sandıklı Kiralık Daire</h3><span class="hub-arrow">↗</span></div>
+                    <p>Ece, Hisar, Zafer TOKİ ve merkezde Sanjet jeotermal &amp; yerden ısıtmalı 1+0, 1+1, 2+1, 3+1 kiralık evler.</p>
+                    <span class="hub-cta">Kiralık İlanları Gör →</span>
+                </a>
+                <a href="/sandikli-satilik-daire" class="hub-card">
+                    <div class="hub-card-top"><h3>Sandıklı Satılık Daire</h3><span class="hub-arrow">↗</span></div>
+                    <p>Sıfır yapılı, asansörlü, kapalı otoparklı ve kat mülkiyetli satılık konut fırsatları.</p>
+                    <span class="hub-cta">Satılık Daireleri Gör →</span>
+                </a>
+                <a href="/sandikli-satilik-arsa" class="hub-card">
+                    <div class="hub-card-top"><h3>Sandıklı Satılık Arsa</h3><span class="hub-arrow">↗</span></div>
+                    <p>Fatih, Ece ve Hisar Mahallelerinde konut ve ticari imarlı, tapusu hazır yatırım arsaları.</p>
+                    <span class="hub-cta">Satılık Arsaları Gör →</span>
+                </a>
+                <a href="/sandikli-satilik-tarla" class="hub-card">
+                    <div class="hub-card-top"><h3>Sandıklı Satılık Tarla</h3><span class="hub-arrow">↗</span></div>
+                    <p>Sorkun, Kusura, Karacaören ve sera bölgesinde yola cepheli, tek tapu tarla ve bağ-bahçeler.</p>
+                    <span class="hub-cta">Satılık Tarlaları Gör →</span>
+                </a>
+                <a href="/sandikli-mustakil-ev" class="hub-card">
+                    <div class="hub-card-top"><h3>Müstakil Ev &amp; Villa</h3><span class="hub-arrow">↗</span></div>
+                    <p>Millet Bahçesi çevresi ve şehir merkezinde bahçeli, geniş arsa paylı müstakil evler.</p>
+                    <span class="hub-cta">Müstakil Evleri Gör →</span>
+                </a>
+                <a href="/sandikli-emlak-rehberi" class="hub-card">
+                    <div class="hub-card-top"><h3>Sandıklı Emlak Rehberi</h3><span class="hub-arrow">↗</span></div>
+                    <p>2026 Sandıklı kira/satılık piyasası, mahalle analizleri, Sanjet ısıtma ve tapu rehberi.</p>
+                    <span class="hub-cta">Rehberi İncele →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- İLETİŞİM & ULUDAĞ TİCARET HARİTA SECTION -->
+    <section id="contact-section" class="section" aria-label="İletişim bilgileri ve Uludağ Ticaret konumu">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 36px;">İletişim &amp; Konum</h2>
+            <div class="contact-layout">
+                <div class="contact-card contact-advisors-card">
+                    <div class="contact-card-head">
+                        <span class="contact-eyebrow">Doğrudan İletişim</span>
+                        <h3>Yetkili Gayrimenkul Danışmanları</h3>
+                        <p class="contact-card-subtitle">Yerinde ekspertiz, randevu ve tapu işlemleri için doğrudan arayın veya yazın.</p>
+                    </div>
+                    <div class="contact-advisor-list">
+                        <div class="contact-advisor-item">
+                            <div class="contact-advisor-meta">
+                                <strong>Ercan ULUDAĞ</strong>
+                                <span>Gayrimenkul Danışmanı · 0532 453 11 71</span>
+                            </div>
+                            <div class="contact-person-actions">
+                                <a href="tel:+905324531171" class="contact-pill-btn contact-pill-call">Ara</a>
+                                <a href="https://wa.me/905324531171" target="_blank" rel="noopener noreferrer" class="contact-pill-btn contact-pill-wa">WhatsApp</a>
+                            </div>
+                        </div>
+                        <div class="contact-advisor-item">
+                            <div class="contact-advisor-meta">
+                                <strong>Hüseyin ULUDAĞ</strong>
+                                <span>Gayrimenkul Danışmanı · 0538 632 28 78</span>
+                            </div>
+                            <div class="contact-person-actions">
+                                <a href="tel:+905386322878" class="contact-pill-btn contact-pill-call">Ara</a>
+                                <a href="https://wa.me/905386322878" target="_blank" rel="noopener noreferrer" class="contact-pill-btn contact-pill-wa">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-card">
+                    <iframe
+                        title="Uludağ Ticaret - Uludağ Emlak Sandıklı Harita Konumu"
+                        src="https://maps.google.com/maps?q=38.4639339,30.2736207+(Uluda%C4%9F%20Ticaret%20-%20Uluda%C4%9F%20Emlak)&z=17&hl=tr&output=embed"
+                        width="100%"
+                        height="300"
+                        style="border:0; display:block;"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div class="map-card-footer">
+                        <span><strong>Uludağ Ticaret / Uludağ Emlak</strong> — Ece Mah. Fenerli Sok. No 3, Sandıklı · Pzt–Cmt 09:00–18:00</span>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=38.4639339,30.2736207" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-small">Uludağ Ticaret'e Yol Tarifi Al ↗</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SADE SSS BÖLÜMÜ -->
+    <section id="faq-section" class="section section-alt" aria-label="Sıkça sorulan sorular">
+        <div class="container faq-container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 36px;">Sıkça Sorulan Sorular</h2>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary class="faq-question">Sandıklı'da kiralık daire fiyatları ne kadar?</summary>
+                    <div class="faq-answer"><p>Afyonkarahisar Sandıklı'da kiralık daire fiyatları oda sayısına, eşyalı olup olmamasına ve ısıtma sistemine göre değişir. Merkezde eşyalı 1+0 ve 1+1 daireler ortalama 12.500 TL – 16.000 TL, 2+1 ve sıfır 3+1 daireler 12.500 TL – 20.000+ TL bandındadır. Güncel ilanlar için <a href="/sandikli-kiralik-daire">Sandıklı Kiralık Daire</a> sayfamızı inceleyebilirsiniz.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Sandıklı'da kiralık ve satılık evlerde hangi mahalleler tercih ediliyor?</summary>
+                    <div class="faq-answer"><p><a href="/sandikli-ece-mahallesi-emlak">Ece Mahallesi</a> (merkez ve Çarşamba Pazarı), <a href="/sandikli-hisar-mahallesi-emlak">Hisar Mahallesi</a> (okullar ve Millet Bahçesi çevresi) ile <a href="/sandikli-fatih-zafer-mahallesi-emlak">Fatih &amp; Zafer (TOKİ) Mahalleleri</a> en yoğun talep gören bölgelerdir.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Sandıklı'da satılık tarla ve arsa alırken nelere dikkat edilmeli?</summary>
+                    <div class="faq-answer"><p>Ada/parsel bilgisi, müstakil tapu durumu, resmi kadastro yoluna cephe, imar durumu ve sulama/elektrik altyapısı kontrol edilmelidir. Tüm <a href="/sandikli-satilik-arsa">arsa</a> ve <a href="/sandikli-satilik-tarla">tarla</a> ilanlarımızda satış öncesi parsel doğrulaması yapılır.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Sanjet jeotermal ısıtmalı dairelerin avantajı nedir?</summary>
+                    <div class="faq-answer"><p>Sanjet şehir jeotermal ısıtma ağı, Sandıklı'nın kış aylarında 24 saat kesintisiz, temiz ve ekonomik ısınma sağlar. İlan sayfalarımızda ısıtma tipi açıkça belirtilir.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Memur ve öğrenciler için eşyalı veya günlük kiralık bulunuyor mu?</summary>
+                    <div class="faq-answer"><p>Evet. <a href="/sandikli-esyali-kiralik-daire">Eşyalı Kiralık Daire</a> kategorimizde 1+0 stüdyo ve 1+1 daireler, <a href="/sandikli-gunluk-kiralik">Günlük Kiralık</a> sayfamızda ise kısa dönem konaklama rehberi yer alır.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">Evimi, arsamı veya tarlamı Uludağ Emlak ile nasıl satabilirim?</summary>
+                    <div class="faq-answer"><p>Yukarıdaki WhatsApp Ekspertiz formundan veya <a href="tel:+905324531171">0532 453 11 71</a> / <a href="tel:+905386322878">0538 632 28 78</a> üzerinden ulaşarak ücretsiz yerinde ekspertiz talep edebilirsiniz.</p></div>
+                </details>
             </div>
         </div>
     </section>
     </main>
 
-    <!-- FOOTER -->
-    <footer class="footer" role="contentinfo">
+    <!-- ZENGİN 4 SÜTUNLU FOOTER -->
+    <footer class="footer footer-rich" role="contentinfo">
         <div class="container">
-            <p>&copy; 2026 Uludağ Emlak — Sandıklı, Afyonkarahisar. Tüm hakları saklıdır.</p>
-            <a href="https://www.instagram.com/uludagemlak03" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; color: white; opacity: 0.7; text-decoration: none; margin-top: 12px; font-size: 0.85rem; transition: opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C16.67.014 16.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-                @uludagemlak03
-            </a>
-            <p style="font-size: 0.75rem; opacity: 0.65; margin-top: 8px;">Satılık daire, kiralık daire, villa, arsa, tarla, müstakil ev, ofis ve dahası...</p>
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-plate">
+                        <img src="logo.png" alt="Uludağ Emlak Logo" width="148" height="40" loading="lazy">
+                    </div>
+                    <p class="footer-tagline">
+                        Afyonkarahisar Sandıklı'da satılık &amp; kiralık daire, müstakil ev, arsa, tarla ve iş yeri danışmanlığı.
+                    </p>
+                    <p class="footer-nap">
+                        Ece Mah. Fenerli Sok. No 3 (Uludağ Ticaret), Sandıklı / Afyonkarahisar<br>
+                        <a href="tel:+905324531171">0532 453 11 71</a> · <a href="tel:+905386322878">0538 632 28 78</a>
+                    </p>
+                    <a href="https://www.instagram.com/uludagemlak03" target="_blank" rel="noopener noreferrer" class="footer-ig-link">
+                        Instagram @uludagemlak03
+                    </a>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Kategoriler</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="/sandikli-kiralik-daire">Sandıklı Kiralık Daire</a></li>
+                        <li><a href="/sandikli-satilik-daire">Sandıklı Satılık Daire</a></li>
+                        <li><a href="/sandikli-satilik-arsa">Sandıklı Satılık Arsa</a></li>
+                        <li><a href="/sandikli-satilik-tarla">Sandıklı Satılık Tarla</a></li>
+                        <li><a href="/sandikli-mustakil-ev">Müstakil Ev &amp; Villa</a></li>
+                        <li><a href="/sandikli-esyali-kiralik-daire">Eşyalı Kiralık Daire</a></li>
+                        <li><a href="/sandikli-gunluk-kiralik">Günlük Kiralık &amp; Termal</a></li>
+                        <li><a href="/sandikli-dukkan-isyeri">Dükkan, Ofis &amp; Devren</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Sandıklı Bölgeleri</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="/sandikli-ece-mahallesi-emlak">Ece Mahallesi Emlak</a></li>
+                        <li><a href="/sandikli-hisar-mahallesi-emlak">Hisar Mah. &amp; Millet Bahçesi</a></li>
+                        <li><a href="/sandikli-fatih-zafer-mahallesi-emlak">Fatih &amp; Zafer (TOKİ) Mah.</a></li>
+                        <li><a href="/sandikli-hudai-kaplicalari-sorkun-tarla-arsa">Hüdai Kaplıcaları &amp; Sorkun</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Rehber &amp; Kurumsal</h4>
+                    <ul class="footer-link-list">
+                        <li><a href="/sandikli-emlak-rehberi">Sandıklı Emlak Rehberi</a></li>
+                        <li><a href="/hakkimizda">Hakkımızda</a></li>
+                        <li><a href="/iletisim">İletişim &amp; Ekspertiz</a></li>
+                        <li><a href="/sss">Sıkça Sorulan Sorular</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p id="footer-copyright">&copy; 2026 Uludağ Emlak — Sandıklı, Afyonkarahisar. Tüm hakları saklıdır.</p>
+            </div>
         </div>
     </footer>
 
@@ -269,9 +671,7 @@
         <div class="modal-overlay"></div>
         <div class="modal-content modal-large">
             <button class="modal-close" aria-label="Kapat">&times;</button>
-            <div id="listing-modal-body" class="modal-body">
-                <!-- İlan detayları JavaScript ile render edilecek -->
-            </div>
+            <div id="listing-modal-body" class="modal-body"></div>
         </div>
     </div>
 
@@ -288,7 +688,7 @@
                     <div class="form-row">
                         <div class="form-group">
                             <label class="form-label" for="form-title">Başlık *</label>
-                            <input type="text" id="form-title" class="form-input" placeholder="Örn: 3+1 Deniz Manzaralı Daire" required>
+                            <input type="text" id="form-title" class="form-input" placeholder="Örn: Hisar Mah. Sanjetli 3+1 Daire" required>
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="form-price">Fiyat (₺) *</label>
@@ -298,7 +698,7 @@
                     <div class="form-row">
                         <div class="form-group">
                             <label class="form-label" for="form-location">Konum *</label>
-                            <input type="text" id="form-location" class="form-input" placeholder="Örn: Bursa, Nilüfer" required>
+                            <input type="text" id="form-location" class="form-input" placeholder="Örn: Afyonkarahisar, Sandıklı, Hisar Mah." required>
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="form-listing-type">İlan Türü *</label>
@@ -319,8 +719,11 @@
                                 <option value="villa">Villa</option>
                                 <option value="mustakil">Müstakil Ev</option>
                                 <option value="arsa">Arsa</option>
+                                <option value="tarla">Tarla</option>
+                                <option value="bahce">Bağ / Bahçe</option>
                                 <option value="dukkan">Dükkan</option>
                                 <option value="ofis">Ofis</option>
+                                <option value="devren">Devren / İş Yeri</option>
                             </select>
                         </div>
                         <div class="form-group">
@@ -347,31 +750,49 @@
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="form-floor">Kat</label>
-                            <input type="number" id="form-floor" class="form-input" placeholder="Örn: 5">
+                            <input type="number" id="form-floor" class="form-input" placeholder="Örn: 3">
                         </div>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
                             <label class="form-label" for="form-building-age">Bina Yaşı</label>
-                            <input type="number" id="form-building-age" class="form-input" placeholder="Örn: 3">
+                            <input type="number" id="form-building-age" class="form-input" placeholder="Örn: 2">
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="form-heating">Isınma Tipi</label>
                             <select id="form-heating" class="form-input">
                                 <option value="">Seçiniz</option>
+                                <option value="jeotermal">Jeotermal (Sanjet vb.)</option>
+                                <option value="yerden">Yerden Isıtma</option>
                                 <option value="dogalgaz">Doğalgaz</option>
                                 <option value="kombi">Kombi</option>
                                 <option value="soba">Soba</option>
                                 <option value="merkezi">Merkezi</option>
                                 <option value="klima">Klima</option>
-                                <option value="yerden">Yerden Isıtma</option>
-                                <option value="jeotermal">Jeotermal (Sanjet vb.)</option>
                             </select>
                         </div>
                     </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="form-furnished">Eşya Durumu (İsteğe Bağlı)</label>
+                            <select id="form-furnished" class="form-input">
+                                <option value="">Belirtilmemiş</option>
+                                <option value="evet">Eşyalı</option>
+                                <option value="hayir">Eşyasız</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="form-ada-parsel">Ada / Parsel (Arsa &amp; Tarla)</label>
+                            <input type="text" id="form-ada-parsel" class="form-input" placeholder="Örn: 1301 / 77">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="form-imar">İmar / Tapu Durumu (İsteğe Bağlı)</label>
+                        <input type="text" id="form-imar" class="form-input" placeholder="Örn: Konut İmarlı, Müstakil Tapulu">
+                    </div>
                     <div class="form-group">
                         <label class="form-label" for="form-description">Açıklama</label>
-                        <textarea id="form-description" class="form-input form-textarea" rows="4" placeholder="İlan hakkında detaylı bilgi yazın..."></textarea>
+                        <textarea id="form-description" class="form-input form-textarea" rows="4" placeholder="Mahalle, okul/pazar/Sanjet yakınlığı ve tüm detayları yazın..."></textarea>
                     </div>
                     <div class="form-group">
                         <label class="form-label" for="form-images">Fotoğraflar</label>
@@ -480,9 +901,9 @@
     <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 
     <!-- SCRIPTS (sıralı yükleme) -->
-    <script defer src="js/firebase-config.js?v=3"></script>
-    <script defer src="js/storage.js?v=8"></script>
-    <script defer src="js/admin.js?v=8"></script>
-    <script defer src="js/app.js?v=9"></script>
+    <script defer src="js/firebase-config.js?v=4"></script>
+    <script defer src="js/storage.js?v=10"></script>
+    <script defer src="js/admin.js?v=14"></script>
+    <script defer src="js/app.js?v=20"></script>
 </body>
 </html>

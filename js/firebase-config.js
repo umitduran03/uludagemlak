@@ -17,7 +17,7 @@ firebase.initializeApp(firebaseConfig);
 const db = firebase.firestore();
 
 // Auth referansı
-const auth = firebase.auth();
+const auth = typeof firebase.auth === 'function' ? firebase.auth() : null;
 
 // Global erişim
 window.db = db;

@@ -1,0 +1,30 @@
+{
+  "name": "Uludağ Emlak Sandıklı",
+  "short_name": "Uludağ Emlak",
+  "description": "Afyonkarahisar Sandıklı satılık ve kiralık daire, arsa, tarla, müstakil ev ve iş yeri ilanları.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#0071E3",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/favicon-32.png?v=3",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png?v=3",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
